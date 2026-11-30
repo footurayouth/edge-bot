@@ -1320,72 +1320,137 @@
     "MES": 2
    },
    "status": "done"
+  },
+  "2026-11-30": {
+   "attempts": 0,
+   "date": "2026-11-30",
+   "targets": {
+    "MES": 0,
+    "MNQ": 0,
+    "M2K": 0,
+    "MYM": 0
+   },
+   "exact": {
+    "MES": 0.0,
+    "MNQ": 0.0,
+    "M2K": 0.0,
+    "MYM": 0.0
+   },
+   "alerts": [],
+   "capital_usd": 109338.34444678784,
+   "signal": {
+    "trend": {
+     "f": 0.0,
+     "x": 0.0,
+     "ndx": 27065.4,
+     "rv20": 47.1,
+     "above_smas": "0/7"
+    },
+    "ibs": {
+     "held": {},
+     "regime_on": true,
+     "today_ibs": {
+      "SPY": 0.592,
+      "QQQ": 0.569,
+      "IWM": 0.433,
+      "DIA": 0.14
+     },
+     "actions": []
+    },
+    "monthend": {
+     "days_left": 0,
+     "s_pct": -3.03,
+     "mes_x": 0.0,
+     "provisional": "LONG"
+    },
+    "gross_x": 0.0,
+    "gross_rounded_x": 0.0
+   },
+   "held_before": {
+    "MES": 2
+   },
+   "orders": [
+    {
+     "symbol": "MES",
+     "expiry": "20261218",
+     "action": "SELL",
+     "qty": 2.0,
+     "status": "Filled",
+     "filled": 2.0,
+     "avg_price": 7354.5,
+     "commission_usd": 1.22,
+     "realized_pnl_usd": 440.06,
+     "why": "target 0, held 2"
+    }
+   ],
+   "held_after": {},
+   "status": "done"
   }
  },
- "last_run": "2026-11-27 13:05 NY",
+ "last_run": "2026-11-30 16:40 NY",
  "last": {
   "attempts": 0,
-  "date": "2026-11-27",
+  "date": "2026-11-30",
   "targets": {
-   "MES": 2,
+   "MES": 0,
    "MNQ": 0,
    "M2K": 0,
    "MYM": 0
   },
   "exact": {
-   "MES": 2.25,
+   "MES": 0.0,
    "MNQ": 0.0,
    "M2K": 0.0,
    "MYM": 0.0
   },
   "alerts": [],
-  "capital_usd": 109426.00302031517,
+  "capital_usd": 109338.34444678784,
   "signal": {
    "trend": {
     "f": 0.0,
     "x": 0.0,
-    "ndx": 26726.4,
-    "rv20": 48.2,
+    "ndx": 27065.4,
+    "rv20": 47.1,
     "above_smas": "0/7"
    },
    "ibs": {
     "held": {},
-    "regime_on": false,
+    "regime_on": true,
     "today_ibs": {
-     "SPY": 0.951,
-     "QQQ": 0.976,
-     "IWM": 0.907,
-     "DIA": 0.986
+     "SPY": 0.592,
+     "QQQ": 0.569,
+     "IWM": 0.433,
+     "DIA": 0.14
     },
     "actions": []
    },
    "monthend": {
-    "days_left": 1,
-    "s_pct": -3.3,
-    "mes_x": 0.75,
+    "days_left": 0,
+    "s_pct": -3.03,
+    "mes_x": 0.0,
     "provisional": "LONG"
    },
-   "gross_x": 0.75,
-   "gross_rounded_x": 0.67
+   "gross_x": 0.0,
+   "gross_rounded_x": 0.0
   },
-  "held_before": {},
+  "held_before": {
+   "MES": 2
+  },
   "orders": [
    {
     "symbol": "MES",
     "expiry": "20261218",
-    "action": "BUY",
+    "action": "SELL",
     "qty": 2.0,
     "status": "Filled",
     "filled": 2.0,
-    "avg_price": 7310.25,
+    "avg_price": 7354.5,
     "commission_usd": 1.22,
-    "realized_pnl_usd": 0.0,
-    "why": "target 2, held 0"
+    "realized_pnl_usd": 440.06,
+    "why": "target 0, held 2"
    }
   ],
-  "held_after": {
-   "MES": 2
-  },
+  "held_after": {},
   "status": "done"
  }
 }
