@@ -21,7 +21,7 @@ Files: `days.csv` (each day's trades and 1x return), `performance.csv` (equity a
 |---|---|
 | QQQ day trade 1x | +0.00% |
 | QQQ day trade 3x | +0.00% |
-| Edge Stack bot (as of 2026-11-27) | -0.35% |
-| S&P 500 (SPY price, same date) | +1.67% |
+| Edge Stack bot (as of 2026-11-30) | -0.44% |
+| S&P 500 (SPY price, same date) | +2.26% |
 
-Last day 2026-11-27 (Edge/SPY columns fill in after the Edge bot's run).
+Last day 2026-11-30 (Edge/SPY columns fill in after the Edge bot's run).
