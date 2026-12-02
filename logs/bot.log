@@ -82,3 +82,7 @@
 2026-12-01 21:20:19,503 INFO signal date 2026-12-01; targets {'MES': 0, 'MNQ': 0, 'M2K': 0, 'MYM': 0} (exact {'MES': 0.0, 'MNQ': 0.0, 'M2K': 0.0, 'MYM': 0.0}); trend 0.0; alerts []
 2026-12-01 21:20:19,976 INFO held {}; cancelled 0 open orders; orders: none
 2026-12-01 21:20:22,980 INFO after: {} -> done
+2026-12-02 21:20:15,647 INFO connected: paper account DU7074769, net liquidation 100,443 EUR = $108,881
+2026-12-02 21:20:20,545 INFO signal date 2026-12-02; targets {'MES': 0, 'MNQ': 0, 'M2K': 0, 'MYM': 0} (exact {'MES': 0.0, 'MNQ': 0.0, 'M2K': 0.0, 'MYM': 0.0}); trend 0.0; alerts []
+2026-12-02 21:20:21,440 INFO held {}; cancelled 0 open orders; orders: none
+2026-12-02 21:20:24,443 INFO after: {} -> done

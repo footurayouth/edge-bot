@@ -1435,12 +1435,62 @@
    "orders": [],
    "held_after": {},
    "status": "done"
+  },
+  "2026-12-02": {
+   "attempts": 0,
+   "date": "2026-12-02",
+   "targets": {
+    "MES": 0,
+    "MNQ": 0,
+    "M2K": 0,
+    "MYM": 0
+   },
+   "exact": {
+    "MES": 0.0,
+    "MNQ": 0.0,
+    "M2K": 0.0,
+    "MYM": 0.0
+   },
+   "alerts": [],
+   "capital_usd": 108880.88882399083,
+   "signal": {
+    "trend": {
+     "f": 0.0,
+     "x": 0.0,
+     "ndx": 27367.6,
+     "rv20": 47.3,
+     "above_smas": "0/7"
+    },
+    "ibs": {
+     "held": {},
+     "regime_on": true,
+     "today_ibs": {
+      "SPY": 0.461,
+      "QQQ": 0.559,
+      "IWM": 0.734,
+      "DIA": 0.617
+     },
+     "actions": []
+    },
+    "monthend": {
+     "days_left": 20,
+     "s_pct": 2.91,
+     "mes_x": 0.0,
+     "provisional": "SHORT"
+    },
+    "gross_x": 0.0,
+    "gross_rounded_x": 0.0
+   },
+   "held_before": {},
+   "orders": [],
+   "held_after": {},
+   "status": "done"
   }
  },
- "last_run": "2026-12-01 16:20 NY",
+ "last_run": "2026-12-02 16:20 NY",
  "last": {
   "attempts": 0,
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "targets": {
    "MES": 0,
    "MNQ": 0,
@@ -1454,29 +1504,29 @@
    "MYM": 0.0
   },
   "alerts": [],
-  "capital_usd": 109069.01874709844,
+  "capital_usd": 108880.88882399083,
   "signal": {
    "trend": {
     "f": 0.0,
     "x": 0.0,
-    "ndx": 27523.8,
-    "rv20": 47.4,
+    "ndx": 27367.6,
+    "rv20": 47.3,
     "above_smas": "0/7"
    },
    "ibs": {
     "held": {},
     "regime_on": true,
     "today_ibs": {
-     "SPY": 0.81,
-     "QQQ": 0.914,
-     "IWM": 0.719,
-     "DIA": 0.685
+     "SPY": 0.461,
+     "QQQ": 0.559,
+     "IWM": 0.734,
+     "DIA": 0.617
     },
     "actions": []
    },
    "monthend": {
-    "days_left": 21,
-    "s_pct": 2.82,
+    "days_left": 20,
+    "s_pct": 2.91,
     "mes_x": 0.0,
     "provisional": "SHORT"
    },
