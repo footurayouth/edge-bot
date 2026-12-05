@@ -24,4 +24,4 @@ Files: `days.csv` (each day's trades and 1x return), `performance.csv` (equity a
 | Edge Stack bot (as of 2026-12-03) | -1.04% |
 | S&P 500 (SPY price, same date) | +3.15% |
 
-Last day 2026-12-03 (Edge/SPY columns fill in after the Edge bot's run).
+Last day 2026-12-04 (Edge/SPY columns fill in after the Edge bot's run).
