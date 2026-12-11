@@ -19,9 +19,9 @@ Files: `days.csv` (each day's trades and 1x return), `performance.csv` (equity a
 <!-- table -->
 | since 2026-11-27 (start $109,812 each) | total |
 |---|---|
-| QQQ day trade 1x | -0.70% |
-| QQQ day trade 3x | -2.10% |
+| QQQ day trade 1x | +0.35% |
+| QQQ day trade 3x | +1.01% |
 | Edge Stack bot (as of 2026-12-03) | -1.04% |
 | S&P 500 (SPY price, same date) | +3.15% |
 
-Last day 2026-12-09 (Edge/SPY columns fill in after the Edge bot's run).
+Last day 2026-12-10 (Edge/SPY columns fill in after the Edge bot's run).
